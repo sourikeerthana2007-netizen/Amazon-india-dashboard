@@ -1,5 +1,7 @@
 # Amazon India Dashboard
 
+Live Dashboard link: https://amazon-india-dashboard-pi.vercel.app/
+
 ## Project Overview
 
 Build an interactive Amazon India Dashboard to analyze sales, profit, products, orders, customer order status, payment methods, fulfilment, and geographic performance.
