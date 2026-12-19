@@ -1,16 +1,65 @@
-# React + Vite
+# Amazon India Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+Build an interactive Amazon India Dashboard to analyze sales, profit, products, orders, customer order status, payment methods, fulfilment, and geographic performance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project transforms business data into clear KPIs, charts, and visual insights to help management understand overall performance and support better business decision-making.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Overall sales and profit performance
+- Monthly sales and profit trends
+- Category-wise sales and profit analysis
+- Top 10 products by sales
+- Order status, return rate, and cancellation rate
+- Category-wise returns and cancellations
+- Sales and profit by payment method
+- Sales and profit by fulfilment method
+- State-wise sales, profit, and order analysis
+- Interactive year and category filters
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- Recharts
+- XLSX
+- CSS
+
+## Dataset
+
+The dashboard uses the Amazon India Sales dataset containing 10,000 order records from 2024 to 2026.
+
+## Running the Project Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sourikeerthana2007-netizen/Amazon-india-dashboard.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd Amazon-india-dashboard
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Project Purpose
+
+To provide management with an easy-to-understand view of Amazon India's business performance through interactive data visualization and reporting.
